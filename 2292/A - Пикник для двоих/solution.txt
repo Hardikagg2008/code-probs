@@ -1,0 +1,22 @@
+t = int(input())
+for _ in range(t):
+    l,a,b = map(int,input().split())
+ 
+    st = []
+    bb = []
+    c = 0
+    d = 0
+    count = 0
+    for i in range(l):
+        if c not in st:
+            st.append(c)
+        c = (c+a)%l
+        if d not in bb:
+            bb.append(d)
+        d = (d+b)%l
+    
+    for x in st:
+        if x in bb:
+            count += 1
+            
+    print(count)
