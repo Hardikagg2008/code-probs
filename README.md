@@ -6,15 +6,17 @@
 
 | Total Problems | Topics |
 |---|---|
-| 2 | 3 |
+| 4 | 5 |
 
 ---
 
 ## 📂 Topic-Wise Problems
 
-- [Uncategorized](#uncategorized) (1)
+- [Uncategorized](#uncategorized) (2)
 - [brute force](#brute-force) (1)
+- [implementation](#implementation) (1)
 - [math](#math) (1)
+- [strings](#strings) (1)
 
 ---
 
@@ -23,6 +25,7 @@
 | # | Problem | Difficulty | Solution |
 |---|---------|------------|----------|
 | 2292A | [Пикник для двоих](https://codeforces.com/contest/2292/problem/A) | Unrated | [PyPy 3-64](https://github.com/Hardikagg2008/code-probs/blob/HEAD/2292/A%20-%20%D0%9F%D0%B8%D0%BA%D0%BD%D0%B8%D0%BA%20%D0%B4%D0%BB%D1%8F%20%D0%B4%D0%B2%D0%BE%D0%B8%D1%85/solution.txt) |
+| 2292B | [Грейпфрутовый сок](https://codeforces.com/contest/2292/problem/B) | Unrated | [PyPy 3-64](https://github.com/Hardikagg2008/code-probs/blob/HEAD/2292/B%20-%20%D0%93%D1%80%D0%B5%D0%B9%D0%BF%D1%84%D1%80%D1%83%D1%82%D0%BE%D0%B2%D1%8B%D0%B9%20%D1%81%D0%BE%D0%BA/solution.txt) |
 
 ### brute force
 
@@ -30,11 +33,23 @@
 |---|---------|------------|----------|
 | 4A | [Арбуз](https://codeforces.com/contest/4/problem/A) | 800 | [Python 3](https://github.com/Hardikagg2008/code-probs/blob/HEAD/4/A%20-%20%D0%90%D1%80%D0%B1%D1%83%D0%B7/solution.py) |
 
+### implementation
+
+| # | Problem | Difficulty | Solution |
+|---|---------|------------|----------|
+| 2290B | [Упрямая ручка](https://codeforces.com/contest/2290/problem/B) | Unrated | [PyPy 3-64](https://github.com/Hardikagg2008/code-probs/blob/HEAD/2290/B%20-%20%D0%A3%D0%BF%D1%80%D1%8F%D0%BC%D0%B0%D1%8F%20%D1%80%D1%83%D1%87%D0%BA%D0%B0/solution.txt) |
+
 ### math
 
 | # | Problem | Difficulty | Solution |
 |---|---------|------------|----------|
 | 4A | [Арбуз](https://codeforces.com/contest/4/problem/A) | 800 | [Python 3](https://github.com/Hardikagg2008/code-probs/blob/HEAD/4/A%20-%20%D0%90%D1%80%D0%B1%D1%83%D0%B7/solution.py) |
+
+### strings
+
+| # | Problem | Difficulty | Solution |
+|---|---------|------------|----------|
+| 2290B | [Упрямая ручка](https://codeforces.com/contest/2290/problem/B) | Unrated | [PyPy 3-64](https://github.com/Hardikagg2008/code-probs/blob/HEAD/2290/B%20-%20%D0%A3%D0%BF%D1%80%D1%8F%D0%BC%D0%B0%D1%8F%20%D1%80%D1%83%D1%87%D0%BA%D0%B0/solution.txt) |
 
 ---
 
