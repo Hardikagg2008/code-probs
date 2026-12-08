@@ -6,7 +6,7 @@
 
 | Total Problems | Topics |
 |---|---|
-| 4 | 5 |
+| 5 | 6 |
 
 ---
 
@@ -14,8 +14,9 @@
 
 - [Uncategorized](#uncategorized) (2)
 - [brute force](#brute-force) (1)
-- [implementation](#implementation) (1)
+- [implementation](#implementation) (2)
 - [math](#math) (1)
+- [sortings](#sortings) (1)
 - [strings](#strings) (1)
 
 ---
@@ -37,6 +38,7 @@
 
 | # | Problem | Difficulty | Solution |
 |---|---------|------------|----------|
+| 1669B | [Тройка](https://codeforces.com/contest/1669/problem/B) | 800 | [PyPy 3-64](https://github.com/Hardikagg2008/code-probs/blob/HEAD/1669/B%20-%20%D0%A2%D1%80%D0%BE%D0%B9%D0%BA%D0%B0/solution.txt) |
 | 2290B | [Упрямая ручка](https://codeforces.com/contest/2290/problem/B) | Unrated | [PyPy 3-64](https://github.com/Hardikagg2008/code-probs/blob/HEAD/2290/B%20-%20%D0%A3%D0%BF%D1%80%D1%8F%D0%BC%D0%B0%D1%8F%20%D1%80%D1%83%D1%87%D0%BA%D0%B0/solution.txt) |
 
 ### math
@@ -44,6 +46,12 @@
 | # | Problem | Difficulty | Solution |
 |---|---------|------------|----------|
 | 4A | [Арбуз](https://codeforces.com/contest/4/problem/A) | 800 | [Python 3](https://github.com/Hardikagg2008/code-probs/blob/HEAD/4/A%20-%20%D0%90%D1%80%D0%B1%D1%83%D0%B7/solution.py) |
+
+### sortings
+
+| # | Problem | Difficulty | Solution |
+|---|---------|------------|----------|
+| 1669B | [Тройка](https://codeforces.com/contest/1669/problem/B) | 800 | [PyPy 3-64](https://github.com/Hardikagg2008/code-probs/blob/HEAD/1669/B%20-%20%D0%A2%D1%80%D0%BE%D0%B9%D0%BA%D0%B0/solution.txt) |
 
 ### strings
 
