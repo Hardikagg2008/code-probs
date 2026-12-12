@@ -6,13 +6,13 @@
 
 | Total Problems | Topics |
 |---|---|
-| 5 | 6 |
+| 7 | 6 |
 
 ---
 
 ## 📂 Topic-Wise Problems
 
-- [Uncategorized](#uncategorized) (2)
+- [Uncategorized](#uncategorized) (4)
 - [brute force](#brute-force) (1)
 - [implementation](#implementation) (2)
 - [math](#math) (1)
@@ -27,6 +27,8 @@
 |---|---------|------------|----------|
 | 2292A | [Пикник для двоих](https://codeforces.com/contest/2292/problem/A) | Unrated | [PyPy 3-64](https://github.com/Hardikagg2008/code-probs/blob/HEAD/2292/A%20-%20%D0%9F%D0%B8%D0%BA%D0%BD%D0%B8%D0%BA%20%D0%B4%D0%BB%D1%8F%20%D0%B4%D0%B2%D0%BE%D0%B8%D1%85/solution.txt) |
 | 2292B | [Грейпфрутовый сок](https://codeforces.com/contest/2292/problem/B) | Unrated | [PyPy 3-64](https://github.com/Hardikagg2008/code-probs/blob/HEAD/2292/B%20-%20%D0%93%D1%80%D0%B5%D0%B9%D0%BF%D1%84%D1%80%D1%83%D1%82%D0%BE%D0%B2%D1%8B%D0%B9%20%D1%81%D0%BE%D0%BA/solution.txt) |
+| 2295A | [Ключи и шкафчики](https://codeforces.com/contest/2295/problem/A) | Unrated | [PyPy 3-64](https://github.com/Hardikagg2008/code-probs/blob/HEAD/2295/A%20-%20%D0%9A%D0%BB%D1%8E%D1%87%D0%B8%20%D0%B8%20%D1%88%D0%BA%D0%B0%D1%84%D1%87%D0%B8%D0%BA%D0%B8/solution.txt) |
+| 2295B | [Коробки с бананами](https://codeforces.com/contest/2295/problem/B) | Unrated | [PyPy 3-64](https://github.com/Hardikagg2008/code-probs/blob/HEAD/2295/B%20-%20%D0%9A%D0%BE%D1%80%D0%BE%D0%B1%D0%BA%D0%B8%20%D1%81%20%D0%B1%D0%B0%D0%BD%D0%B0%D0%BD%D0%B0%D0%BC%D0%B8/solution.txt) |
 
 ### brute force
 
